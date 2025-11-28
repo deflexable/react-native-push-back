@@ -1,0 +1,29 @@
+{
+  "name": "react-native-push-back",
+  "version": "1.0.0",
+  "description": "Centralize approach for your back button handler subscription",
+  "keywords": [
+    "back button",
+    "back handler",
+    "push back",
+    "centralize handler",
+    "centralize button",
+    "push",
+    "back"
+  ],
+  "homepage": "https://github.com/deflexable/react-native-push-back#readme",
+  "bugs": {
+    "url": "https://github.com/deflexable/react-native-push-back/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deflexable/react-native-push-back.git"
+  },
+  "license": "MIT",
+  "author": "Anthony",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
